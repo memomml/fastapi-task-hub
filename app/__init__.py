@@ -1,0 +1,1 @@
+"""FastAPI Task Hub application."""
